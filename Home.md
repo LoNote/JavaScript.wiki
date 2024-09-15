@@ -1,0 +1,13 @@
+Welcome to the Most important Paragraph wiki!
+				                 _ # Network 08-04-024_
+					               AI
+In information technology, a **network** is defined as the connection of at least two computer systems, either by a cable or a wireless connection. The simplest network is a combination of two computers connected by a cable, known as a **peer-to-peer network**. In such a network, both participants have equal privileges, and each computer can access the data of the other device and share resources like disk space, applications, or peripheral devices (such as printers). Modern networks tend to be more complex, often using **client-server networks** where a central computer (server) provides resources to other participants (clients). These networks allow multiple devices to communicate and share information efficiently. For example, your home Wi-Fi network connects various devices wireless to a router, which acts as a central node for the household and provides access to the Internet . 
+
+				                           WIKIPEDIA 
+A computer network is a set of computers sharing resources located on or provided by network nodes. Computers use common communication protocols over digital interconnections to communicate with each other. These interconnections are made up of telecommunication network technologies based on physically wired, optical, and wireless radio-frequency methods that may be arranged in a variety of network technologies.
+
+The nodes of a computer network can include personal computers, servers, networking hardware, or other specialized or general-purpose hosts. They are identified by network addresses and may have host names. Host names serve as memorable labels for the nodes and are rarely changed after initial assignment. Network addresses serve for locating and identifying the nodes by communication protocols such as the Internet Protocol.
+
+Computer networks may be classified by many criteria, including the transmission medium used to carry signals, bandwidth, communications protocols to organize network traffic, the network size, the topology, traffic control mechanisms, and organizational intent.[citation needed]
+
+Computer networks support many applications and services, such as access to the World Wide Web, digital video and audio, shared use of application and storage servers, printers and fax machines, and use of email and instant messaging applications. 
